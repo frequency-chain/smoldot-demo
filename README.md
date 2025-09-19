@@ -31,3 +31,7 @@ This runs the main smoldot proof-of-concept that:
   - Best block changes
   - Finalized blocks
   - Retracted blocks
+
+References
+[json-rpc-interface-spec](https://github.com/paritytech/json-rpc-interface-spec)
+[json-rpc-docs](https://paritytech.github.io/json-rpc-interface-spec/)
