@@ -1,6 +1,6 @@
 # SMOLDOT Demo
 
-This demo project demonstrates XCM (Cross-Consensus Message) testing using smoldot, a lightweight Substrate client implementation.
+This demo project demonstrates smoldot
 
 ## Prerequisites
 
